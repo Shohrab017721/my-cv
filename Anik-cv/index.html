@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>CV - Dani Martinez</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, sans-serif;
+}
+
+body{
+    background:#999;
+    display:flex;
+    justify-content:center;
+    padding:20px;
+}
+
+/* A4 SIZE */
+.cv{
+    width:210mm;
+    height:297mm;
+    background:#fff;
+    display:flex;
+    box-shadow:0 0 15px rgba(0,0,0,0.3);
+}
+
+/* LEFT SIDE */
+.left{
+    width:35%;
+    background:#d9d9d9;
+    padding:20px;
+}
+
+/* PROFILE */
+.profile{
+    display:flex;
+    align-items:center;
+    margin-bottom:20px;
+}
+
+.profile img{
+    width:130px;
+    height:130px;
+    border-radius:50%;
+    border:4px solid #fff;
+    position: absolute;
+    
+}
+
+.name-box{
+    background:#4a74c9;
+    color:#fff;
+    padding:12px 15px;
+    border-radius:15px;
+    margin-left:19px;
+    border-radius:  50px 40px 40px 50px;
+    
+}
+
+.name-box h2{
+    font-size:20px;
+    width: 700px;
+    height: 100px;
+    position: relative;
+    left: 130px;
+    top: 20px;;
+}
+
+.name-box p{
+    font-size:12px;
+    position: relative;
+    left: 130px;
+    bottom: 40px;
+}
+
+/* LEFT TITLES */
+.title{
+    background:#4a74c9;
+    color:#fff;
+    padding:6px;
+    font-size:13px;
+    margin:15px 0 8px;
+}
+
+/* LEFT TEXT */
+.left p{
+    font-size:12px;
+    margin-bottom:6px;
+}
+
+/* SKILLS */
+.skill{
+    font-size:12px;
+    margin:8px 0;
+}
+
+.bar{
+    width:100%;
+    height:7px;
+    background:#eee;
+}
+
+.fill{
+    height:100%;
+    background:#4a74c9;
+}
+
+/* RIGHT SIDE */
+.right{
+    width:65%;
+    padding:25px;
+    margin-top: 150px;
+}
+
+/* WORK EXPERIENCE */
+.right h3{
+    font-size:18px;
+    border-bottom:2px solid #000;
+    margin-bottom:15px;
+}
+
+.work{
+    margin-bottom:15px;
+}
+
+.work h4{
+    font-size:14px;
+}
+
+.work span{
+    font-size:12px;
+    color:#444;
+}
+
+/* REFERENCE */
+.reference{
+    margin-top:30px;
+   
+}
+
+.ref-title{
+    background:#4a74c9;
+    color:#fff;
+    padding:6px;
+    width:130px;
+    font-size:13px;
+    margin-bottom:10px;
+    display: flex;
+    justify-content: center;
+}
+
+.reference p{
+    font-size:12px;
+    margin:4px 0;
+}
+
+/* PRINT PERFECT */
+@media print{
+    body{
+        background:#fff;
+        padding:0;
+    }
+    .cv{
+        box-shadow:none;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="cv">
+
+    <!-- LEFT -->
+    <div class="left">
+
+        <div class="profile">
+            <img src="https://i.ibb.co/7C1Y8Zz/profile.jpg">
+            <div class="name-box">
+                <h2>Dani Martinez</h2>
+                <p>Graphic Designer</p>
+            </div>
+        </div>
+
+        <div class="title">Contact Me</div>
+        <p>Phone: +0123-456123</p>
+        <p>Email: hello@gmail.com</p>
+        <p>Address: 123 Anywhere St, Any City</p>
+
+        <div class="title">Education</div>
+        <p><b>Course Studied</b></p>
+        <p>University / College</p>
+        <p>2006 - 2008</p><br>
+
+        <p><b>Course Studied</b></p>
+        <p>University / College</p>
+        <p>2006 - 2008</p>
+
+        <div class="title">Skills</div>
+
+        <div class="skill">UI/UX
+            <div class="bar"><div class="fill" style="width:85%"></div></div>
+        </div>
+
+        <div class="skill">Visual Design
+            <div class="bar"><div class="fill" style="width:75%"></div></div>
+        </div>
+
+        <div class="skill">User Flows
+            <div class="bar"><div class="fill" style="width:70%"></div></div>
+        </div>
+
+        <div class="skill">Process Flows
+            <div class="bar"><div class="fill" style="width:65%"></div></div>
+        </div>
+
+    </div>
+
+    <!-- RIGHT -->
+    <div class="right">
+
+        <h3>Work Experience</h3>
+
+        <div class="work">
+            <h4>• Senior Graphic Designer</h4>
+            <span>Gullible Enterprise | 2020 - 2024</span>
+        </div><br>
+
+        <div class="work">
+            <h4>•  Graphic Designer</h4>
+            <span>CRR Technologies | 2015 - 2019</span>
+        </div><br>
+
+        <div class="work">
+            <h4>•  Junior Graphic Designer</h4>
+            <span>Emanuel Agency | 2010 - 2015</span>
+        </div>
+
+        <div class="reference">
+            <div class="ref-title">Reference</div>
+            <p><b>Name:</b> MR. Mourex</p>
+            <p><b>Designation:</b> Managing Director</p>
+            <p><b>Mobile:</b> 01XXXXXXXXX</p>
+            <p><b>Email:</b> moure@gmail.com</p>
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>
